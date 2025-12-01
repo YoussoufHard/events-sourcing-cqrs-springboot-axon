@@ -1,4 +1,5 @@
 package net.youssouf.eventssourcingcsrsaxon.commands.dtos;
 
-public class AddNewAccountRequestDTO {
+public record AddNewAccountRequestDTO(double initialBalance, String currency){
+
 }
