@@ -16,7 +16,7 @@ Ce projet implémente un système de gestion de comptes bancaires utilisant les 
 
 1. Cloner le dépôt :
    ```
-   git clone <repository-url>
+   git clone https://github.com/YoussoufHard/events-sourcing-cqrs-springboot-axon.git
    cd events-sourcing-csrs-axon
    ```
 
