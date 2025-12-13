@@ -7,6 +7,7 @@ import jakarta.persistence.Id;
 import lombok.*;
 import net.youssouf.eventssourcingcsrsaxon.enums.AccountStatus;
 
+import java.time.Instant;
 import java.util.Date;
 @Entity
 @Getter
@@ -19,7 +20,7 @@ public class Account {
     @Id
     private String Id;
     private double balance ;
-    private Date createdAt;
+    private Instant createdAt;
     @Enumerated(EnumType.STRING)
     private AccountStatus status;
     private String currency;
